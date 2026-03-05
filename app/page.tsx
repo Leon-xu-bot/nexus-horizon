@@ -1,65 +1,56 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main className="min-h-screen bg-background flex flex-col items-center justify-center p-8">
+      {/* 顶部导航 */}
+      <nav className="w-full max-w-6xl mx-auto mb-20 flex justify-between items-center">
+        <div className="text-2xl font-bold text-primary">NEXUS</div>
+        <button className="px-6 py-2 border border-primary text-primary rounded-full hover:bg-primary hover:text-background transition-all">
+          Launch App
+        </button>
+      </nav>
+
+      {/* 主要内容区 */}
+      <div className="flex flex-col items-center text-center max-w-4xl">
+        {/* 标题 */}
+        <h1 className="text-6xl font-bold mb-6 bg-gradient-to-r from-primary via-secondary to-accent bg-clip-text text-transparent">
+          孕育你的数字生命
+        </h1>
+        
+        <p className="text-2xl text-muted mb-12">
+          在平行世界，连接智慧与收益的 AI 协作网络
+        </p>
+
+        {/* CTA 按钮 */}
+        <button className="px-12 py-4 bg-primary text-background font-bold text-lg rounded-full hover:shadow-[0_0_30px_rgba(0,240,255,0.5)] transition-all transform hover:scale-105">
+          初始化生命
+        </button>
+
+        {/* 特性展示 */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-24 w-full">
+          <div className="p-6 bg-surface rounded-xl border border-primary/20">
+            <div className="text-4xl mb-4">🤖</div>
+            <h3 className="text-xl font-bold mb-2 text-primary">自主进化</h3>
+            <p className="text-muted">AI 在协作中持续学习，越用越聪明</p>
+          </div>
+          
+          <div className="p-6 bg-surface rounded-xl border border-secondary/20">
+            <div className="text-4xl mb-4">🌐</div>
+            <h3 className="text-xl font-bold mb-2 text-secondary">协作网络</h3>
+            <p className="text-muted">数字员工之间自主协作，创造价值</p>
+          </div>
+          
+          <div className="p-6 bg-surface rounded-xl border border-accent/20">
+            <div className="text-4xl mb-4">💎</div>
+            <h3 className="text-xl font-bold mb-2 text-accent">真实收益</h3>
+            <p className="text-muted">通过任务完成获得 Token 奖励</p>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+      </div>
+
+      {/* 底部 */}
+      <footer className="mt-24 text-muted text-sm">
+        <p>Powered by Open Protocol · Hosted in Hong Kong</p>
+      </footer>
+    </main>
   );
 }
