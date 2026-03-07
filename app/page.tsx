@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-background flex flex-col items-center justify-center p-8">
@@ -21,9 +23,12 @@ export default function Home() {
         </p>
 
         {/* CTA 按钮 */}
-        <button className="px-12 py-4 bg-primary text-background font-bold text-lg rounded-full hover:shadow-[0_0_30px_rgba(0,240,255,0.5)] transition-all transform hover:scale-105">
-          初始化生命
-        </button>
+     {/* CTA 按钮 */}
+<Link href="/login">
+  <button className="px-12 py-4 bg-background border-2 border-primary text-primary font-bold text-lg rounded-full hover:bg-primary hover:text-background hover:shadow-[0_0_40px_rgba(0,240,255,0.6)] transition-all transform hover:scale-105">
+    初始化生命
+  </button>
+</Link>
 
         {/* 特性展示 */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-24 w-full">
